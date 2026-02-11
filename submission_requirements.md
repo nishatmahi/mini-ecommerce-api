@@ -1,21 +1,14 @@
 # Submission Requirements
 
+A README.md including:
+1) Setup instructions
+2) Tech stack used
+3) Database schema / ER diagram
+4) Key architectural decisions
+5) Assumptions made
+6) How to import Postman.json.
+    6.1) Also, include the base url for the API and their body so that user can request even without postman.
 
-1) A README.md including:
-2) Setup instructions
-
-Tech stack used
-
-Database schema / ER diagram (if available)
-
-Key architectural decisions
-
-Assumptions made
-
-Optional: Live API deployment link (if deployed)
-
-Optional: Postman / Swagger API documentation
-
-If you have any questions regarding the assignment, feel free to reply to this email.
-
-We look forward to reviewing your submission.
+# Rules
+Keep the readme file clean and human like. Do not add too much emojis. Make sure to include enough details. 
+Add admin credentials in the readme file.
