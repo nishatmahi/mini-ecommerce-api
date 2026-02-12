@@ -2,7 +2,7 @@
 
 A backend system simulating a basic online shopping platform. This project focuses on authentication, role-based access control, product management, cart operations, and order processing while ensuring proper business logic and data consistency.
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### 1. Prerequisites
 - Node.js (v14 or higher)
@@ -95,7 +95,7 @@ The database consists of the following core entities:
 
 ---
 
-## 🏛 Key Architectural Decisions
+## Key Architectural Decisions
 1.  **Layered Architecture**: The application is structured into Routes, Controllers, and Middleware for separation of concerns.
 2.  **Transactional Integrity**: Critical operations like placing an order (which involves inventory deduction, order creation, and cart clearing) are wrapped in database transactions (`BEGIN`, `COMMIT`, `ROLLBACK`) to ensure data consistency.
 3.  **Concurrency Control**: We use `FOR UPDATE` locking when checking stock levels during order placement to prevent race conditions where two users might buy the last item simultaneously.
@@ -104,7 +104,7 @@ The database consists of the following core entities:
 
 ---
 
-## 📝 Assumptions
+## Assumptions
 - **Stock Reservation**: Stock is deducted only when the order is successfully placed, not when added to the cart.
 - **Single Active Cart**: A user can have only one `ACTIVE` cart at a time.
 - **Currency**: All monetary values are treated as a standard unit (e.g., USD) with 2 decimal places.
@@ -113,12 +113,12 @@ The database consists of the following core entities:
 
 ---
 
-## 📡 API Usage & Postman Import
+## API Usage & Postman Import
 
 ### Base URL
 `http://localhost:3000/api`
 
-### Importing Postman Collection
+### <font color="skyblue">Importing Postman Collection</font>
 1.  Open Postman.
 2.  Click **Import**.
 3.  Select the `postman.json` file included in this repository.
